@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23e0a54a' stroke-width='4'/><path d='M50 22 C58 40 72 44 60 62 C56 70 60 74 50 80 C40 74 44 70 40 62 C28 44 42 40 50 22 Z' fill='%23e0a54a'/></svg>" />
 </head>
 <body>
@@ -51,6 +51,20 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
+      <div class="embers" aria-hidden="true">
+        <span class="ember" style="left:6%;  animation-duration:9s;  animation-delay:0s"></span>
+        <span class="ember" style="left:15%; animation-duration:11s; animation-delay:2s"></span>
+        <span class="ember" style="left:24%; animation-duration:8s;  animation-delay:4s; width:2px; height:2px"></span>
+        <span class="ember" style="left:33%; animation-duration:12s; animation-delay:1s"></span>
+        <span class="ember" style="left:44%; animation-duration:10s; animation-delay:5s"></span>
+        <span class="ember" style="left:52%; animation-duration:9s;  animation-delay:3s; width:2px; height:2px"></span>
+        <span class="ember" style="left:61%; animation-duration:13s; animation-delay:0s"></span>
+        <span class="ember" style="left:70%; animation-duration:8s;  animation-delay:6s"></span>
+        <span class="ember" style="left:78%; animation-duration:11s; animation-delay:2s; width:2px; height:2px"></span>
+        <span class="ember" style="left:86%; animation-duration:10s; animation-delay:4s"></span>
+        <span class="ember" style="left:93%; animation-duration:12s; animation-delay:1s"></span>
+        <span class="ember" style="left:38%; animation-duration:14s; animation-delay:7s; width:2px; height:2px"></span>
+      </div>
       <div class="hero-inner">
         <svg class="hero-emblem" viewBox="0 0 100 100" aria-hidden="true">
           <circle cx="50" cy="50" r="46" fill="none" stroke="url(#emberGrad)" stroke-width="3"/>
@@ -76,7 +90,7 @@
         <div class="rule-div"><span>✦</span></div>
       </div>
       <div class="prose reveal">
-        <p>Ambar-nu-Falmar é vasto e sombrio, e cada região dele parece um mundo à parte. Florestas que engolem quem entra. Reinos presos em intrigas antigas. Cidades esquecidas sob a pedra. Profundezas onde a luz nunca chegou. Você pode cruzar uma fronteira e encontrar algo que não se parece em nada com o que ficou para trás.</p>
+        <p class="dropcap">Ambar-nu-Falmar é vasto e sombrio, e cada região dele parece um mundo à parte. Florestas que engolem quem entra. Reinos presos em intrigas antigas. Cidades esquecidas sob a pedra. Profundezas onde a luz nunca chegou. Você pode cruzar uma fronteira e encontrar algo que não se parece em nada com o que ficou para trás.</p>
         <p class="pull ember-text">Todo poder aqui cobra um preço. E toda história tem consequência.</p>
         <p>Guerras antigas deixaram cicatrizes que ainda moldam o presente — mas muito do que aconteceu virou <span class="muted">lenda, meia-verdade, sussurro à beira do fogo</span>. Ninguém sabe tudo. O que é real, o que é mito e o que ainda espera ser descoberto — isso é com a sua mesa.</p>
       </div>
@@ -132,16 +146,16 @@
       <div class="section-head reveal">
         <p class="section-kicker">Personagens · Povos</p>
         <h2>Quem você pode ser</h2>
-        <p>Cada linhagem desperta um potencial próprio ao longo da jornada. Estes são os povos que você pode encarnar.</p>
+        <p>Sete linhagens, sete formas de encarar o mundo. Os detalhes de regra ficam no guia — aqui vai o que é <em>ser</em> cada uma delas.</p>
       </div>
-      <div class="codex">
-        <div class="codex-row reveal"><div class="codex-name"><h3>Drows</h3><span class="codex-tag">Elfos das Sombras</span></div><p class="codex-desc">Predadores do subterrâneo, com visão no escuro e no calor — e olhos que temem a luz do sol.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Duskelven</h3><span class="codex-tag">Elfos do Crepúsculo</span></div><p class="codex-desc">Elfos sombrios das florestas profundas, ligados à mata e à penumbra entre o dia e a noite.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Humanos</h3><span class="codex-tag">Adaptáveis</span></div><p class="codex-desc">Sem um dom único, mas capazes de tudo. Escolhem sua própria ênfase e prosperam onde outros não vão.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Homens-Fera</h3><span class="codex-tag">Reino das Feras</span></div><p class="codex-desc">Linhagens de Tigre, Urso, Lobo, Leão e Alce — cada uma com a força e o instinto do seu animal.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Gnomos</h3><span class="codex-tag">Engenhosos</span></div><p class="codex-desc">Mentes voltadas à engenharia e à invenção, transformando teoria em máquina e curiosidade em vantagem.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Duendes</h3><span class="codex-tag">Feéricos</span></div><p class="codex-desc">Trapaceiros de sangue feérico, mestres da lábia, do truque e de sair ileso de onde não deviam.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Anões</h3><span class="codex-tag">Da Pedra e do Juramento</span></div><p class="codex-desc">Firmes como a rocha que habitam, ligados por juramentos que valem mais do que a própria vida.</p></div>
+      <div class="plates">
+        <article class="plate reveal"><span class="plate-glyph">◐</span><h3 class="plate-name">Drows</h3><p class="plate-flavor">Nascidos onde o sol nunca chegou. Enxergam no escuro o que os outros só conseguem temer.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">❧</span><h3 class="plate-name">Duskelven</h3><p class="plate-flavor">Filhos da floresta na hora incerta entre o dia e a noite — silenciosos como a própria penumbra.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">✶</span><h3 class="plate-name">Humanos</h3><p class="plate-flavor">Sem um dom para chamar de seu. E é justamente por isso que podem se tornar qualquer coisa.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">✦</span><h3 class="plate-name">Homens-Fera</h3><p class="plate-flavor">A fera não é o que eles vestem. É o que corre por dentro, esperando a hora de romper.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">⚙</span><h3 class="plate-name">Gnomos</h3><p class="plate-flavor">Onde os outros veem sucata, eles já enxergam a engrenagem que ainda não começou a girar.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">❉</span><h3 class="plate-name">Duendes</h3><p class="plate-flavor">Sorriso largo, mãos rápidas e a verdade sempre a um passo fora do seu alcance.</p></article>
+        <article class="plate reveal"><span class="plate-glyph">⬢</span><h3 class="plate-name">Anões</h3><p class="plate-flavor">A palavra de um anão pesa como a montanha — e costuma durar mais do que ela.</p></article>
       </div>
     </section>
 
@@ -206,6 +220,6 @@
     <span>Worldbuilding &amp; sistema por <a href="https://weyzin.github.io" target="_blank" rel="noopener">weyzin</a> e Belphegor</span>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23e0a54a' stroke-width='4'/><path d='M50 22 C58 40 72 44 60 62 C56 70 60 74 50 80 C40 74 44 70 40 62 C28 44 42 40 50 22 Z' fill='%23e0a54a'/></svg>" />
 </head>
 <body>
@@ -61,7 +61,7 @@
         <h2>A regra de ouro</h2>
       </div>
       <div class="prose reveal">
-        <p>Quase tudo se resolve <strong>comparando valores</strong> — atributos, níveis e recursos — guiado pela descrição das ações. O Mestre olha o que cada lado tem e faz, e a ficção decide. Uma diferença de <strong>2 pontos</strong> já é uma vantagem grande; <strong>3 ou mais</strong> costuma significar domínio total daquela troca.</p>
+        <p class="dropcap">Quase tudo se resolve <strong>comparando valores</strong> — atributos, níveis e recursos — guiado pela descrição das ações. O Mestre olha o que cada lado tem e faz, e a ficção decide. Uma diferença de <strong>2 pontos</strong> já é uma vantagem grande; <strong>3 ou mais</strong> costuma significar domínio total daquela troca.</p>
         <p class="muted">O dado (um d20) entra apenas em três situações:</p>
       </div>
       <div class="manifesto reveal" style="margin-top:20px">
@@ -105,22 +105,31 @@
         <h2>Atributos</h2>
         <p>Oito atributos básicos, de 0 a 5, dizem no que o personagem é bom. Dois especiais medem a firmeza da mente.</p>
       </div>
-      <h3 class="subhead reveal">Físicos &amp; de saúde</h3>
-      <div class="stat-grid reveal">
-        <div class="stat"><span class="stat-abbr">AGI</span><span class="stat-name">Agilidade</span><p>Velocidade, reflexos, equilíbrio e esquiva.</p></div>
-        <div class="stat"><span class="stat-abbr">DES</span><span class="stat-name">Destreza</span><p>Precisão manual, armas de finesse, disparos, mecanismos.</p></div>
-        <div class="stat"><span class="stat-abbr">FOR</span><span class="stat-name">Força</span><p>Poder bruto: golpes pesados, agarrões, carga.</p></div>
-        <div class="stat"><span class="stat-abbr">VIS</span><span class="stat-name">Visão</span><p>Acuidade, mira à distância, foco em magias de alvo.</p></div>
-        <div class="stat"><span class="stat-abbr">VIG</span><span class="stat-name">Vigor</span><p>Fôlego e condição física. Define parte do HP.</p></div>
-        <div class="stat"><span class="stat-abbr">RES</span><span class="stat-name">Resistência</span><p>Aguentar dano, doenças, venenos e desgaste.</p></div>
-        <div class="stat"><span class="stat-abbr">INT</span><span class="stat-name">Inteligência</span><p>Raciocínio, conhecimento e potência de magias estruturadas.</p></div>
-        <div class="stat"><span class="stat-abbr">PP</span><span class="stat-name">Poder Psíquico</span><p>Telepatia, telecinese, ilusões, ataque e defesa mental.</p></div>
+      <div class="tome sheet reveal">
+        <span class="sheet-label">Ficha · 8 atributos básicos (0–5)</span>
+        <div class="attr-grid">
+          <div class="attr"><span class="attr-box">AGI</span><span class="attr-body"><strong>Agilidade</strong><span>Reflexos, equilíbrio e esquiva.</span></span></div>
+          <div class="attr"><span class="attr-box">DES</span><span class="attr-body"><strong>Destreza</strong><span>Precisão, finesse, disparos, mecanismos.</span></span></div>
+          <div class="attr"><span class="attr-box">FOR</span><span class="attr-body"><strong>Força</strong><span>Poder bruto: golpes, agarrões, carga.</span></span></div>
+          <div class="attr"><span class="attr-box">VIS</span><span class="attr-body"><strong>Visão</strong><span>Acuidade, mira e foco em magias de alvo.</span></span></div>
+          <div class="attr"><span class="attr-box">VIG</span><span class="attr-body"><strong>Vigor</strong><span>Fôlego e condição — define parte do HP.</span></span></div>
+          <div class="attr"><span class="attr-box">RES</span><span class="attr-body"><strong>Resistência</strong><span>Aguentar dano, venenos e desgaste.</span></span></div>
+          <div class="attr"><span class="attr-box">INT</span><span class="attr-body"><strong>Inteligência</strong><span>Raciocínio e potência de magia estruturada.</span></span></div>
+          <div class="attr"><span class="attr-box">PP</span><span class="attr-body"><strong>Poder Psíquico</strong><span>Telepatia, telecinese, ilusão, defesa mental.</span></span></div>
+        </div>
       </div>
-      <h3 class="subhead reveal">Especiais &amp; derivados</h3>
-      <div class="stat-grid reveal">
-        <div class="stat"><span class="stat-abbr">FDV</span><span class="stat-name">Força de Vontade (0–10)</span><p>Firmeza mental: reduz dano psíquico, resiste a medo/controle e dá sobrevida a 0 HP.</p></div>
-        <div class="stat"><span class="stat-abbr">SAB</span><span class="stat-name">Sabedoria (0–2)</span><p>Quanto entende o mundo — culturas, história, política, magia teórica — em Domínios de Sabedoria.</p></div>
-        <div class="stat"><span class="stat-abbr">INI / DEF / DEFM</span><p>Iniciativa e defesas física e mágica, derivadas dos atributos, equipamento e experiência.</p></div>
+      <div class="statblocks reveal" style="margin-top:16px">
+        <div class="statblock">
+          <div class="sb-head"><span class="sb-name">Especiais</span><span class="sb-type">definidos pelo Mestre</span></div>
+          <div class="sb-line"><span class="sb-key">FDV · 0–10</span><span class="sb-val"><strong>Força de Vontade.</strong> Reduz dano psíquico, resiste a medo/controle e dá sobrevida a 0 HP.</span></div>
+          <div class="sb-line"><span class="sb-key">SAB · 0–2</span><span class="sb-val"><strong>Sabedoria.</strong> O quanto entende o mundo, em Domínios de Sabedoria.</span></div>
+        </div>
+        <div class="statblock">
+          <div class="sb-head"><span class="sb-name">Derivados</span><span class="sb-type">calculados</span></div>
+          <div class="sb-line"><span class="sb-key">INI</span><span class="sb-val">Iniciativa — ordem de ação no combate.</span></div>
+          <div class="sb-line"><span class="sb-key">DEF</span><span class="sb-val">Defesa física, quando há rolagem de ataque.</span></div>
+          <div class="sb-line"><span class="sb-key">DEFM</span><span class="sb-val">Defesa mágica e psíquica.</span></div>
+        </div>
       </div>
       <h3 class="subhead reveal">Escala de valores</h3>
       <div class="table-wrap reveal">
@@ -227,14 +236,42 @@
         <h2>Raças jogáveis</h2>
         <p>Cada raça tem traços inatos e um teto próprio de Nível de Raça (NRa) — o quão longe seu potencial pode despertar.</p>
       </div>
-      <div class="codex">
-        <div class="codex-row reveal"><div class="codex-name"><h3>Drows</h3><span class="codex-tag">Elfos das Sombras · NRa 9</span></div><p class="codex-desc">Predadores do subterrâneo, com visão no escuro e no calor — e uma fraqueza real diante da luz do sol.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Duskelven</h3><span class="codex-tag">Elfos do Crepúsculo · NRa 9</span></div><p class="codex-desc">Elfos sombrios das florestas profundas, à vontade na penumbra entre o dia e a noite.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Humanos</h3><span class="codex-tag">Adaptáveis · NRa 6</span></div><p class="codex-desc">Sem um dom único, mas versáteis: escolhem sua própria Ênfase e se moldam a qualquer papel.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Homens-Fera</h3><span class="codex-tag">Reino das Feras · NRa 8–10</span></div><p class="codex-desc">Linhagens de Tigre, Lobo, Leão e Alce (NRa 9, 9, 9 e 8) e a robusta linhagem do Urso (NRa 10).</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Gnomos</h3><span class="codex-tag">Engenhosos · NRa 7</span></div><p class="codex-desc">Mentes de engenharia e invenção, que transformam teoria em máquina e curiosidade em vantagem.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Duendes</h3><span class="codex-tag">Feéricos · NRa 7</span></div><p class="codex-desc">Trapaceiros de sangue feérico, mestres da lábia e do truque na hora certa.</p></div>
-        <div class="codex-row reveal"><div class="codex-name"><h3>Anões</h3><span class="codex-tag">Da Pedra · NRa 8</span></div><p class="codex-desc">Firmes como a rocha que habitam, ligados por juramentos que valem mais que a própria vida.</p></div>
+      <div class="statblocks">
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Drows</span><span class="sb-type">Elfo das Sombras</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>9</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Visão no escuro e no calor; predadores subterrâneos — porém vulneráveis à luz do sol.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Duskelven</span><span class="sb-type">Elfo do Crepúsculo</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>9</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Afinidade com a floresta e a penumbra; furtividade e sentidos aguçados na mata.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Humanos</span><span class="sb-type">Adaptáveis</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>6</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Escolhem uma <strong>Ênfase</strong> própria; versáteis, se moldam a qualquer papel.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Homens-Fera</span><span class="sb-type">Reino das Feras</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>8–10</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Linhagens</span><span class="sb-val">Tigre, Lobo e Leão (9), Alce (8) e Urso (10) — cada uma com força e instinto próprios.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Gnomos</span><span class="sb-type">Engenhosos</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>7</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Engenharia e invenção; transformam teoria em máquina e curiosidade em vantagem.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Duendes</span><span class="sb-type">Feéricos</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>7</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Sangue feérico; mestres da lábia, do truque e da fuga na hora certa.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Anões</span><span class="sb-type">Da Pedra</span></div>
+          <div class="sb-line"><span class="sb-key">NRa máx</span><span class="sb-val"><strong>8</strong></span></div>
+          <div class="sb-line"><span class="sb-key">Traços</span><span class="sb-val">Resistência da rocha; ligados por juramentos que definem quem são.</span></div>
+        </div>
       </div>
     </section>
 
@@ -245,16 +282,44 @@
         <h2>Classes</h2>
         <p>As classes moldam seu estilo e seus poderes — organizados em <strong>Passiva</strong>, <strong>Skills</strong> e uma <strong>Ultimate</strong>, liberados conforme o Nível de Classe. As ultimates sempre cobram um preço.</p>
       </div>
-      <div class="klass-grid">
-        <article class="klass reveal"><span class="klass-tag">Aço &amp; disciplina</span><h3>Guerreiro</h3><p>O combatente completo: técnica e versatilidade em qualquer linha de frente.</p></article>
-        <article class="klass reveal"><span class="klass-tag">Fúria</span><h3>Bárbaro</h3><p>Poder bruto que troca cautela por devastação — mais perigoso quanto mais ferido.</p></article>
-        <article class="klass reveal"><span class="klass-tag">Corpo como arma</span><h3>Pugilista</h3><p>Sem lâmina, sem distância. Só reflexo, precisão e a certeza de que o corpo basta.</p></article>
-        <article class="klass reveal"><span class="klass-tag">A muralha</span><h3>Escudeiro</h3><p>A parede viva que segura a linha e mantém os aliados de pé.</p></article>
-        <article class="klass reveal"><span class="klass-tag">Sombra &amp; truque</span><h3>Ladino</h3><p>Furtividade, artimanha e a lâmina que ninguém vê chegar.</p></article>
-        <article class="klass reveal"><span class="klass-tag">Mestria de arma</span><h3>Usuário de Arma</h3><p>Devoção total a uma arma — Espadachim, Lanceiro ou Arqueiro.</p></article>
-        <article class="klass reveal"><span class="klass-tag">Conhecimento é poder</span><h3>Mago</h3><p>Transforma estudo em força elemental, pelas Tradições do Evocador, Tecelão, Sábio ou Cantor.</p></article>
-        <p class="klass-free reveal">E se preferir, jogue em <strong>Modo Livre</strong> — sem classe, moldando o personagem só pela história.</p>
+      <div class="statblocks">
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Guerreiro</span><span class="sb-type">Marcial</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Foco</span><span class="sb-val">Técnica e versatilidade — o combatente completo em qualquer linha de frente.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Bárbaro</span><span class="sb-type">Marcial · Fúria</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Foco</span><span class="sb-val">Dano bruto que cresce com o perigo — mais devastador quanto mais ferido.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Pugilista</span><span class="sb-type">Marcial · Desarmado</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Foco</span><span class="sb-val">Combate corpo a corpo sem armas: reflexo, precisão e o corpo como arma.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Escudeiro</span><span class="sb-type">Marcial · Defensivo</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Foco</span><span class="sb-val">Proteção e controle de linha — a muralha que mantém os aliados de pé.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Ladino</span><span class="sb-type">Furtivo</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Foco</span><span class="sb-val">Furtividade, artimanha e dano preciso — vence antes que percebam a luta.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Usuário de Arma</span><span class="sb-type">Marcial · Mestria</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Vias</span><span class="sb-val"><strong>Espadachim · Lanceiro · Arqueiro</strong> — devoção total a uma única arma.</span></div>
+        </div>
+        <div class="statblock reveal">
+          <div class="sb-head"><span class="sb-name">Mago</span><span class="sb-type">Arcano</span></div>
+          <div class="sb-line"><span class="sb-key">Poderes</span><span class="sb-val">Passiva · Skills · Ultimate</span></div>
+          <div class="sb-line"><span class="sb-key">Tradições</span><span class="sb-val"><strong>Evocador · Tecelão · Sábio · Cantor</strong> — conhecimento que vira força elemental.</span></div>
+        </div>
       </div>
+      <p class="klass-free reveal" style="max-width:900px; margin:16px auto 0">Os graus dos poderes abrem com o Nível de Classe — <strong>I</strong> (NCl 1), <strong>II</strong> (5), <strong>III</strong> (10) e <strong>IV</strong> (15). E se preferir, jogue em <strong>Modo Livre</strong>, sem classe.</p>
     </section>
 
     <!-- CTA -->
@@ -273,6 +338,6 @@
     <span>Worldbuilding &amp; sistema por <a href="https://weyzin.github.io" target="_blank" rel="noopener">weyzin</a> e Belphegor</span>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
