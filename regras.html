@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Regras — Ambar-nu-Falmar</title>
+  <meta name="description" content="Guia de regras de Ambar-nu-Falmar: um sistema quase sem dados, focado em interpretação. Atributos, criação de personagem, combate, forças, raças e classes." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23e0a54a' stroke-width='4'/><path d='M50 22 C58 40 72 44 60 62 C56 70 60 74 50 80 C40 74 44 70 40 62 C28 44 42 40 50 22 Z' fill='%23e0a54a'/></svg>" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <linearGradient id="emberGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0a54a"/><stop offset="1" stop-color="#c9772f"/>
+    </linearGradient>
+  </defs></svg>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="brand" aria-label="Ambar-nu-Falmar — início">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="url(#emberGrad)" stroke-width="4"/>
+        <path d="M50 22 C58 40 72 44 60 62 C56 70 60 74 50 80 C40 74 44 70 40 62 C28 44 42 40 50 22 Z" fill="url(#emberGrad)"/>
+      </svg>
+      <span class="brand-name"><b>Ambar</b>-nu-Falmar</span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação">
+      <a href="#nucleo">Sistema</a>
+      <a href="#atributos">Atributos</a>
+      <a href="#criacao">Criação</a>
+      <a href="#forcas">Forças</a>
+      <a href="#racas">Raças</a>
+      <a href="#classes">Classes</a>
+      <a href="index.html" class="nav-cta">← O Mundo</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- INTRO -->
+    <section class="section" style="padding-top:140px; text-align:center">
+      <p class="section-kicker reveal">Guia de Regras</p>
+      <h1 class="hero-title ember-text reveal" style="font-size:clamp(2.2rem,6vw,3.6rem); margin-bottom:22px">Como se joga</h1>
+      <p class="lead reveal">Ambar-nu-Falmar usa um sistema feito para histórias em que as <strong>decisões</strong> e a <strong>interpretação</strong> importam mais que a sorte dos dados. Os números existem para apoiar a narrativa — nunca para engessá-la.</p>
+      <div class="rule-div reveal" style="margin-top:28px"><span>✦</span></div>
+    </section>
+
+    <!-- NÚCLEO -->
+    <section class="section" id="nucleo" style="padding-top:20px">
+      <div class="section-head reveal">
+        <p class="section-kicker">O Núcleo</p>
+        <h2>A regra de ouro</h2>
+      </div>
+      <div class="prose reveal">
+        <p>Quase tudo se resolve <strong>comparando valores</strong> — atributos, níveis e recursos — guiado pela descrição das ações. O Mestre olha o que cada lado tem e faz, e a ficção decide. Uma diferença de <strong>2 pontos</strong> já é uma vantagem grande; <strong>3 ou mais</strong> costuma significar domínio total daquela troca.</p>
+        <p class="muted">O dado (um d20) entra apenas em três situações:</p>
+      </div>
+      <div class="manifesto reveal" style="margin-top:20px">
+        <div class="principle"><div class="p-num">01</div><div><h3>Caos &amp; imprevisto</h3><p>Batalhas em massa, desabamentos, chuvas de flechas — quando o resultado é genuinamente incerto.</p></div></div>
+        <div class="principle"><div class="p-num">02</div><div><h3>Risco &amp; suspense</h3><p>Quando um jogador ou o Mestre <em>quer</em> emoção e a chance de dar errado.</p></div></div>
+        <div class="principle"><div class="p-num">03</div><div><h3>Quando a regra pede</h3><p>Certas habilidades e maestrias exigem rolagem explícita. Fora isso, compara-se.</p></div></div>
+      </div>
+    </section>
+
+    <!-- COMBATE -->
+    <section class="section" id="combate">
+      <div class="section-head reveal">
+        <p class="section-kicker">Combate</p>
+        <h2>Aço sem rolagem</h2>
+        <p>Quando o Mestre quer uma referência numérica clara, o combate corpo a corpo usa dois valores.</p>
+      </div>
+      <div class="prose reveal">
+        <div class="formula"><b>VAC</b> (Valor de Ataque) = max(FOR, DES) + BCombate + bônus da arma</div>
+        <div class="formula"><b>VDC</b> (Valor de Defesa) = max(AGI, RES) + BCombate + bônus da armadura/escudo</div>
+        <p class="muted" style="font-size:.95rem">À distância, troque FOR/DES por VIS/DES. <b class="cmt" style="font-family:var(--font-mono)">BCombate = ⌊ Nível de Combate ÷ 5 ⌋</b>. A diferença entre ataque e defesa define o resultado:</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="rules-table">
+          <thead><tr><th>VAC − VDC</th><th>Resultado</th></tr></thead>
+          <tbody>
+            <tr><td>≤ −2</td><td>Ataque falha feio; o defensor ganha vantagem na cena.</td></tr>
+            <tr><td>−1</td><td>Falha por pouco; sem vantagens extras.</td></tr>
+            <tr><td>0</td><td>Choque de forças; há um custo para um ou ambos.</td></tr>
+            <tr><td>+1 a +2</td><td>Acerto normal; o efeito esperado da ação.</td></tr>
+            <tr><td>≥ +3</td><td>Sucesso esmagador; ferida séria, desarme, derrubada.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note reveal"><b>Morte instantânea.</b> Se um personagem sofrer dano igual ou maior que <strong>2× seu HP máximo</strong> num único turno, ele morre na hora — ignorando qualquer regra de sobrevida.</div>
+    </section>
+
+    <!-- ATRIBUTOS -->
+    <section class="section" id="atributos">
+      <div class="section-head reveal">
+        <p class="section-kicker">A Ficha</p>
+        <h2>Atributos</h2>
+        <p>Oito atributos básicos, de 0 a 5, dizem no que o personagem é bom. Dois especiais medem a firmeza da mente.</p>
+      </div>
+      <h3 class="subhead reveal">Físicos &amp; de saúde</h3>
+      <div class="stat-grid reveal">
+        <div class="stat"><span class="stat-abbr">AGI</span><span class="stat-name">Agilidade</span><p>Velocidade, reflexos, equilíbrio e esquiva.</p></div>
+        <div class="stat"><span class="stat-abbr">DES</span><span class="stat-name">Destreza</span><p>Precisão manual, armas de finesse, disparos, mecanismos.</p></div>
+        <div class="stat"><span class="stat-abbr">FOR</span><span class="stat-name">Força</span><p>Poder bruto: golpes pesados, agarrões, carga.</p></div>
+        <div class="stat"><span class="stat-abbr">VIS</span><span class="stat-name">Visão</span><p>Acuidade, mira à distância, foco em magias de alvo.</p></div>
+        <div class="stat"><span class="stat-abbr">VIG</span><span class="stat-name">Vigor</span><p>Fôlego e condição física. Define parte do HP.</p></div>
+        <div class="stat"><span class="stat-abbr">RES</span><span class="stat-name">Resistência</span><p>Aguentar dano, doenças, venenos e desgaste.</p></div>
+        <div class="stat"><span class="stat-abbr">INT</span><span class="stat-name">Inteligência</span><p>Raciocínio, conhecimento e potência de magias estruturadas.</p></div>
+        <div class="stat"><span class="stat-abbr">PP</span><span class="stat-name">Poder Psíquico</span><p>Telepatia, telecinese, ilusões, ataque e defesa mental.</p></div>
+      </div>
+      <h3 class="subhead reveal">Especiais &amp; derivados</h3>
+      <div class="stat-grid reveal">
+        <div class="stat"><span class="stat-abbr">FDV</span><span class="stat-name">Força de Vontade (0–10)</span><p>Firmeza mental: reduz dano psíquico, resiste a medo/controle e dá sobrevida a 0 HP.</p></div>
+        <div class="stat"><span class="stat-abbr">SAB</span><span class="stat-name">Sabedoria (0–2)</span><p>Quanto entende o mundo — culturas, história, política, magia teórica — em Domínios de Sabedoria.</p></div>
+        <div class="stat"><span class="stat-abbr">INI / DEF / DEFM</span><p>Iniciativa e defesas física e mágica, derivadas dos atributos, equipamento e experiência.</p></div>
+      </div>
+      <h3 class="subhead reveal">Escala de valores</h3>
+      <div class="table-wrap reveal">
+        <table class="rules-table">
+          <thead><tr><th>Valor</th><th>Nível</th><th>Modificador em d20</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>Inexistente / debilitado</td><td>−4</td></tr>
+            <tr><td>1</td><td>Fraco</td><td>−2</td></tr>
+            <tr><td>2</td><td>Comum (adulto sem treino)</td><td>+0</td></tr>
+            <tr><td>3</td><td>Treinado (profissional)</td><td>+2</td></tr>
+            <tr><td>4</td><td>Excepcional (referência local)</td><td>+4</td></tr>
+            <tr><td>5</td><td>Lendário (auge humano)</td><td>+6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted reveal" style="text-align:center; font-size:.9rem; margin-top:10px">Valores acima de 5 pertencem a dragões, aberrações e criaturas míticas.</p>
+    </section>
+
+    <!-- CRIAÇÃO -->
+    <section class="section" id="criacao">
+      <div class="section-head reveal">
+        <p class="section-kicker">Do zero ao herói</p>
+        <h2>Criação de personagem</h2>
+        <p>Cinco passos e você está pronto para jogar. A profundidade aparece com o tempo de mesa.</p>
+      </div>
+      <div class="manifesto reveal">
+        <div class="principle"><div class="p-num">01</div><div><h3>Distribua 12 pontos</h3><p>Reparta entre os 8 atributos. Todos começam em 0 e o limite na criação é 3 — os valores 4 e 5 só chegam com o avanço de nível.</p></div></div>
+        <div class="principle"><div class="p-num">02</div><div><h3>Escolha um Arquétipo de Função</h3><p>Tank, Off-Tank, DPS corpo a corpo ou à distância, Suporte ou Assassino. Ele define seu HP (veja a tabela abaixo).</p></div></div>
+        <div class="principle"><div class="p-num">03</div><div><h3>Escolha um Perfil de Energia</h3><p>Físico, Arcano ou Híbrido — define suas reservas de Mana e Stamina.</p></div></div>
+        <div class="principle"><div class="p-num">04</div><div><h3>Defina Vontade e Sabedoria</h3><p>FDV inicial entre 2 e 6, conforme o histórico; SAB de 0 a 2, com seus Domínios de Sabedoria.</p></div></div>
+        <div class="principle"><div class="p-num">05</div><div><h3>Escolha raça e caminho</h3><p>Sua linhagem (que desperta com o tempo) e, se quiser, uma classe — ou o Modo Livre, sem classe.</p></div></div>
+      </div>
+
+      <h3 class="subhead reveal">Arquétipos de Função &amp; HP</h3>
+      <div class="table-wrap reveal">
+        <table class="rules-table">
+          <thead><tr><th>Arquétipo</th><th>HP inicial</th><th>HP por Patamar de Combate</th></tr></thead>
+          <tbody>
+            <tr><td>Tank</td><td>40</td><td>+8</td></tr>
+            <tr><td>Off-Tank</td><td>35</td><td>+6</td></tr>
+            <tr><td>DPS corpo a corpo</td><td>25</td><td>+5</td></tr>
+            <tr><td>DPS à distância</td><td>20</td><td>+3</td></tr>
+            <tr><td>Suporte</td><td>18</td><td>+3</td></tr>
+            <tr><td>Assassino</td><td>15</td><td>+2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="formula reveal"><b>HP Máx</b> = HP inicial do arquétipo + (Patamar de Combate × ganho) + (VIG × 5)</div>
+
+      <h3 class="subhead reveal">Perfis de Energia</h3>
+      <div class="prose reveal" style="max-width:820px">
+        <div class="formula"><b>Físico</b> — Mana = 10 + 2·INT + PCl·2 &nbsp;·&nbsp; Stamina = 20 + 5·AGI + PC·5</div>
+        <div class="formula"><b>Arcano</b> — Mana = 20 + 5·INT + PCl·5 &nbsp;·&nbsp; Stamina = 10 + 2·AGI + PC·2</div>
+        <div class="formula"><b>Híbrido</b> — Mana = 10 + 3·INT + PCl·3 &nbsp;·&nbsp; Stamina = 10 + 3·AGI + PC·3</div>
+        <p class="muted" style="font-size:.9rem"><span style="font-family:var(--font-mono)">PC = ⌊NC÷5⌋</span> (Patamar de Combate) · <span style="font-family:var(--font-mono)">PCl = ⌊NCl÷5⌋</span> (Patamar de Classe).</p>
+      </div>
+    </section>
+
+    <!-- PROGRESSÃO -->
+    <section class="section" id="progressao">
+      <div class="section-head reveal">
+        <p class="section-kicker">Evolução</p>
+        <h2>Três trilhas de nível</h2>
+        <p>Você não sobe de "nível" genérico. Cresce em três frentes independentes.</p>
+      </div>
+      <div class="cosmo reveal">
+        <article class="cosmo-card"><span class="rune">⚔</span><h3>Nível de Combate (NC)</h3><p>Sobe só lutando — "quantas vezes você já quase morreu em batalha". Alimenta HP, Stamina e o Bônus de Combate.</p></article>
+        <article class="cosmo-card"><span class="rune">✷</span><h3>Nível de Classe (NCl)</h3><p>Cresce com aprendizado e prática da classe. Libera habilidades, magias e ultimates.</p></article>
+        <article class="cosmo-card"><span class="rune">❖</span><h3>Nível de Raça (NRa)</h3><p>O despertar da sua linhagem: poderes raciais, sentidos e resistências próprios do seu povo.</p></article>
+      </div>
+      <div class="note reveal"><b>Progressão de atributos é lenta.</b> Seu <strong>Nível Geral</strong> (NG = NC + NCl + NRa) rende <strong>+1 ponto de atributo</strong> só nos marcos <strong>5, 15, 25, 35…</strong> — por isso cada ponto importa tanto.</div>
+    </section>
+
+    <!-- FORÇAS -->
+    <section class="section" id="forcas">
+      <div class="section-head reveal">
+        <p class="section-kicker">Poder</p>
+        <h2>As três forças</h2>
+        <p>Toda magia e todo poder sobrenatural nascem de uma destas três vias. Cada uma pensa e cobra de um jeito.</p>
+      </div>
+      <div class="forces">
+        <article class="force force-mana reveal">
+          <h3>Mana</h3>
+          <p class="force-sub">a energia formulável</p>
+          <p>Guardada no coração, processada pela mente, moldada em fórmulas e elementos (terra, água, fogo, ar). É a espinha dorsal do Mago — e progride por <strong>conhecimento</strong>: quanto mais você entende, mais alcança.</p>
+        </article>
+        <article class="force force-aura reveal">
+          <h3>Aura</h3>
+          <p class="force-sub">a energia qualitativa</p>
+          <p>Flui por meridianos e pontos focais do corpo. Não é projétil — é presença e domínio de si. Cultivada em <strong>seis graus</strong> sob um mestre, cada grau soma anos de vida. Rara, ligada a ordens e linhagens.</p>
+        </article>
+        <article class="force force-atmo reveal">
+          <h3>Atmo</h3>
+          <p class="force-sub">a energia latente</p>
+          <p>Dorme em todos e desperta por um <strong>gatilho</strong>, ao fim de uma jornada pessoal. Multiplica as outras duas e marca a alma para sempre. Não pertence a nenhuma classe — é o poder que atravessa a própria morte.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RAÇAS -->
+    <section class="section" id="racas">
+      <div class="section-head reveal">
+        <p class="section-kicker">Linhagens</p>
+        <h2>Raças jogáveis</h2>
+        <p>Cada raça tem traços inatos e um teto próprio de Nível de Raça (NRa) — o quão longe seu potencial pode despertar.</p>
+      </div>
+      <div class="codex">
+        <div class="codex-row reveal"><div class="codex-name"><h3>Drows</h3><span class="codex-tag">Elfos das Sombras · NRa 9</span></div><p class="codex-desc">Predadores do subterrâneo, com visão no escuro e no calor — e uma fraqueza real diante da luz do sol.</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Duskelven</h3><span class="codex-tag">Elfos do Crepúsculo · NRa 9</span></div><p class="codex-desc">Elfos sombrios das florestas profundas, à vontade na penumbra entre o dia e a noite.</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Humanos</h3><span class="codex-tag">Adaptáveis · NRa 6</span></div><p class="codex-desc">Sem um dom único, mas versáteis: escolhem sua própria Ênfase e se moldam a qualquer papel.</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Homens-Fera</h3><span class="codex-tag">Reino das Feras · NRa 8–10</span></div><p class="codex-desc">Linhagens de Tigre, Lobo, Leão e Alce (NRa 9, 9, 9 e 8) e a robusta linhagem do Urso (NRa 10).</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Gnomos</h3><span class="codex-tag">Engenhosos · NRa 7</span></div><p class="codex-desc">Mentes de engenharia e invenção, que transformam teoria em máquina e curiosidade em vantagem.</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Duendes</h3><span class="codex-tag">Feéricos · NRa 7</span></div><p class="codex-desc">Trapaceiros de sangue feérico, mestres da lábia e do truque na hora certa.</p></div>
+        <div class="codex-row reveal"><div class="codex-name"><h3>Anões</h3><span class="codex-tag">Da Pedra · NRa 8</span></div><p class="codex-desc">Firmes como a rocha que habitam, ligados por juramentos que valem mais que a própria vida.</p></div>
+      </div>
+    </section>
+
+    <!-- CLASSES -->
+    <section class="section" id="classes">
+      <div class="section-head reveal">
+        <p class="section-kicker">Caminhos</p>
+        <h2>Classes</h2>
+        <p>As classes moldam seu estilo e seus poderes — organizados em <strong>Passiva</strong>, <strong>Skills</strong> e uma <strong>Ultimate</strong>, liberados conforme o Nível de Classe. As ultimates sempre cobram um preço.</p>
+      </div>
+      <div class="klass-grid">
+        <article class="klass reveal"><span class="klass-tag">Aço &amp; disciplina</span><h3>Guerreiro</h3><p>O combatente completo: técnica e versatilidade em qualquer linha de frente.</p></article>
+        <article class="klass reveal"><span class="klass-tag">Fúria</span><h3>Bárbaro</h3><p>Poder bruto que troca cautela por devastação — mais perigoso quanto mais ferido.</p></article>
+        <article class="klass reveal"><span class="klass-tag">Corpo como arma</span><h3>Pugilista</h3><p>Sem lâmina, sem distância. Só reflexo, precisão e a certeza de que o corpo basta.</p></article>
+        <article class="klass reveal"><span class="klass-tag">A muralha</span><h3>Escudeiro</h3><p>A parede viva que segura a linha e mantém os aliados de pé.</p></article>
+        <article class="klass reveal"><span class="klass-tag">Sombra &amp; truque</span><h3>Ladino</h3><p>Furtividade, artimanha e a lâmina que ninguém vê chegar.</p></article>
+        <article class="klass reveal"><span class="klass-tag">Mestria de arma</span><h3>Usuário de Arma</h3><p>Devoção total a uma arma — Espadachim, Lanceiro ou Arqueiro.</p></article>
+        <article class="klass reveal"><span class="klass-tag">Conhecimento é poder</span><h3>Mago</h3><p>Transforma estudo em força elemental, pelas Tradições do Evocador, Tecelão, Sábio ou Cantor.</p></article>
+        <p class="klass-free reveal">E se preferir, jogue em <strong>Modo Livre</strong> — sem classe, moldando o personagem só pela história.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <div class="section-head reveal" style="margin-bottom:0">
+        <p class="section-kicker">Está tudo pronto</p>
+        <h2>O resto se aprende jogando</h2>
+        <p>Estas são as bases. A profundidade — maestrias, o combate completo e os segredos do mundo — vem com a mesa.</p>
+        <a href="index.html" class="btn btn-primary">Voltar ao mundo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Ambar-nu-Falmar · guia de regras</span>
+    <span>Worldbuilding &amp; sistema por <a href="https://weyzin.github.io" target="_blank" rel="noopener">weyzin</a> e Belphegor</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
