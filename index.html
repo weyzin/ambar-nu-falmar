@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='none' stroke='%23e0a54a' stroke-width='4'/><path d='M50 22 C58 40 72 44 60 62 C56 70 60 74 50 80 C40 74 44 70 40 62 C28 44 42 40 50 22 Z' fill='%23e0a54a'/></svg>" />
 </head>
 <body>
@@ -104,22 +104,23 @@
         <p>As regiões são tão diferentes entre si que uma campanha pode não lembrar em nada a próxima. Alguns caminhos que o mundo abre:</p>
       </div>
       <div class="showcase reveal" id="showcase">
-        <ul class="showcase-list" role="tablist" aria-label="Temas de campanha">
-          <li><button class="sc-tab active" data-theme="intriga"><span class="sc-dot">♛</span>Intriga &amp; Reinos</button></li>
-          <li><button class="sc-tab" data-theme="exploracao"><span class="sc-dot">❧</span>Exploração &amp; Ruínas</button></li>
-          <li><button class="sc-tab" data-theme="subterraneo"><span class="sc-dot">◣</span>O Subterrâneo</button></li>
-          <li><button class="sc-tab" data-theme="subaquatico"><span class="sc-dot">≈</span>Campanhas Subaquáticas</button></li>
-          <li><button class="sc-tab" data-theme="puzzles"><span class="sc-dot">❉</span>Puzzles &amp; Mistérios</button></li>
-          <li><button class="sc-tab" data-theme="guerra"><span class="sc-dot">⚔</span>Guerra &amp; Sobrevivência</button></li>
-        </ul>
-        <div class="showcase-panel">
-          <div class="sc-panel active" data-panel="intriga"><span class="sc-watermark" aria-hidden="true">♛</span><span class="sc-rune">♛</span><h3>Intriga &amp; Reinos</h3><p>Cortes, política, traições e alianças frágeis. Poder que se conquista com palavras tão bem quanto com aço.</p></div>
-          <div class="sc-panel" data-panel="exploracao"><span class="sc-watermark" aria-hidden="true">❧</span><span class="sc-rune">❧</span><h3>Exploração &amp; Ruínas</h3><p>Florestas indomadas e ruínas de eras esquecidas — o impulso de ver o que há depois da próxima colina.</p></div>
-          <div class="sc-panel" data-panel="subterraneo"><span class="sc-watermark" aria-hidden="true">◣</span><span class="sc-rune">◣</span><h3>O Subterrâneo</h3><p>Cavernas sem fim, cidades sob a rocha e o que quer que tenha aprendido a viver longe do sol.</p></div>
-          <div class="sc-panel frost" data-panel="subaquatico"><span class="sc-watermark" aria-hidden="true">≈</span><span class="sc-rune">≈</span><h3>Campanhas Subaquáticas <span class="sc-badge">raro</span></h3><p>Mundos inteiros sob as águas, com povos, cidades e perigos próprios — uma ambientação que quase nenhuma mesa consegue oferecer.</p></div>
-          <div class="sc-panel" data-panel="puzzles"><span class="sc-watermark" aria-hidden="true">❉</span><span class="sc-rune">❉</span><h3>Puzzles &amp; Mistérios</h3><p>Enigmas, investigação, armadilhas e segredos. Aventuras em que a cabeça importa tanto quanto a espada.</p></div>
-          <div class="sc-panel" data-panel="guerra"><span class="sc-watermark" aria-hidden="true">⚔</span><span class="sc-rune">⚔</span><h3>Guerra &amp; Sobrevivência</h3><p>Campos de batalha, hordas e escolhas duras. Onde sobreviver já é uma vitória — e cobra seu preço.</p></div>
-        </div>
+        <button class="sc-tab active" data-theme="intriga"><span class="sc-dot">♛</span>Intriga &amp; Reinos<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel active" data-panel="intriga"><span class="sc-watermark" aria-hidden="true">♛</span><span class="sc-rune">♛</span><h3>Intriga &amp; Reinos</h3><p>Cortes, política, traições e alianças frágeis. Poder que se conquista com palavras tão bem quanto com aço.</p></div>
+
+        <button class="sc-tab" data-theme="exploracao"><span class="sc-dot">❧</span>Exploração &amp; Ruínas<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel" data-panel="exploracao"><span class="sc-watermark" aria-hidden="true">❧</span><span class="sc-rune">❧</span><h3>Exploração &amp; Ruínas</h3><p>Florestas indomadas e ruínas de eras esquecidas — o impulso de ver o que há depois da próxima colina.</p></div>
+
+        <button class="sc-tab" data-theme="subterraneo"><span class="sc-dot">◣</span>O Subterrâneo<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel" data-panel="subterraneo"><span class="sc-watermark" aria-hidden="true">◣</span><span class="sc-rune">◣</span><h3>O Subterrâneo</h3><p>Cavernas sem fim, cidades sob a rocha e o que quer que tenha aprendido a viver longe do sol.</p></div>
+
+        <button class="sc-tab" data-theme="subaquatico"><span class="sc-dot">≈</span>Campanhas Subaquáticas<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel frost" data-panel="subaquatico"><span class="sc-watermark" aria-hidden="true">≈</span><span class="sc-rune">≈</span><h3>Campanhas Subaquáticas <span class="sc-badge">raro</span></h3><p>Mundos inteiros sob as águas, com povos, cidades e perigos próprios — uma ambientação que quase nenhuma mesa consegue oferecer.</p></div>
+
+        <button class="sc-tab" data-theme="puzzles"><span class="sc-dot">❉</span>Puzzles &amp; Mistérios<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel" data-panel="puzzles"><span class="sc-watermark" aria-hidden="true">❉</span><span class="sc-rune">❉</span><h3>Puzzles &amp; Mistérios</h3><p>Enigmas, investigação, armadilhas e segredos. Aventuras em que a cabeça importa tanto quanto a espada.</p></div>
+
+        <button class="sc-tab" data-theme="guerra"><span class="sc-dot">⚔</span>Guerra &amp; Sobrevivência<span class="sc-chev" aria-hidden="true">▾</span></button>
+        <div class="sc-panel" data-panel="guerra"><span class="sc-watermark" aria-hidden="true">⚔</span><span class="sc-rune">⚔</span><h3>Guerra &amp; Sobrevivência</h3><p>Campos de batalha, hordas e escolhas duras. Onde sobreviver já é uma vitória — e cobra seu preço.</p></div>
       </div>
     </section>
 
@@ -220,6 +221,6 @@
     <span>Worldbuilding &amp; sistema por <a href="https://weyzin.github.io" target="_blank" rel="noopener">weyzin</a> e Belphegor</span>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
